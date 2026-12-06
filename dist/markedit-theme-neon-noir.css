@@ -1,0 +1,183 @@
+/*
+ * Neon Noir for MarkEdit - Light / Dark
+ * Requires MarkEdit v1.38.0+.
+ *
+ * Palette observed in Xcode 27.2 (27B52), Appearance > Neon Noir.
+ * Unofficial adaptation, not affiliated with Apple.
+ * Uses solid backgrounds instead of Xcode's gradients.
+ * Markdown and popup/search styling are MarkEdit-specific adaptations.
+ * General symbols use project colors; standard/constant names use other-member colors.
+ * Preserves MarkEdit's font family, size, spacing and Markdown formatting.
+ */
+
+@media (prefers-color-scheme: light) {
+  .cm-editor {
+    --neon-noir-background: #eaf4ff;
+    --neon-noir-text: #2a2532;
+    --neon-noir-comment: #676c81;
+    --neon-noir-keyword: #8a35d8;
+    --neon-noir-string: #a8511a;
+    --neon-noir-number: #c42a1b;
+    --neon-noir-link: #0047bb;
+    --neon-noir-preprocessor: #007f77;
+    --neon-noir-type-definition: #006bd0;
+    --neon-noir-member-definition: #0050a8;
+    --neon-noir-type: #0077a4;
+    --neon-noir-member: #00598b;
+    --neon-noir-other-member: #5e00cc;
+    --neon-noir-selection: #b3d7ff;
+    --neon-noir-caret: #007aff;
+    --neon-noir-active-line: #e6eaf4;
+    --neon-noir-inline-code-background: rgba(207, 177, 182, 0.2);
+    --neon-noir-invisibles: #a5a7b2;
+    --neon-noir-inserted: #008447;
+    --neon-noir-deleted: #c62421;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .cm-editor {
+    --neon-noir-background: #002f53;
+    --neon-noir-text: #f4f2f9;
+    --neon-noir-comment: #adb4ce;
+    --neon-noir-keyword: #c9a1fe;
+    --neon-noir-string: #ff981f;
+    --neon-noir-number: #7dd300;
+    --neon-noir-link: #5b95e1;
+    --neon-noir-preprocessor: #ff8f7d;
+    --neon-noir-type-definition: #85bafe;
+    --neon-noir-member-definition: #5297e0;
+    --neon-noir-type: #4dc5fd;
+    --neon-noir-member: #299ed9;
+    --neon-noir-other-member: #9482e1;
+    --neon-noir-selection: #3f638b;
+    --neon-noir-caret: #007aff;
+    --neon-noir-active-line: #253661;
+    --neon-noir-inline-code-background: rgba(247, 94, 176, 0.2);
+    --neon-noir-invisibles: #747c9b;
+    --neon-noir-inserted: #00e076;
+    --neon-noir-deleted: #ff8f81;
+  }
+}
+
+.cm-editor {
+  --markedit-editor-color: var(--neon-noir-text);
+  --markedit-editor-background-color: var(--neon-noir-background);
+  --markedit-caret-color: var(--neon-noir-caret);
+  --markedit-selection-background-color: var(--neon-noir-selection);
+  --markedit-selection-match-color: var(--neon-noir-text);
+  --markedit-selection-match-background-color: var(--neon-noir-selection);
+  --markedit-search-match-color: var(--neon-noir-text);
+  --markedit-search-match-background-color: var(--neon-noir-active-line);
+  --markedit-search-match-outline: 1px solid var(--neon-noir-keyword);
+  --markedit-search-match-selected-color: var(--neon-noir-text);
+  --markedit-search-match-selected-background-color: var(--neon-noir-selection);
+  --markedit-search-match-selected-box-shadow: none;
+  --markedit-bracket-match-color: var(--neon-noir-text);
+  --markedit-bracket-match-background-color: var(--neon-noir-active-line);
+  --markedit-bracket-match-outline: 1px solid var(--neon-noir-keyword);
+  --markedit-bracket-match-box-shadow: none;
+  --markedit-gutter-color: var(--neon-noir-comment);
+  --markedit-gutter-background-color: var(--neon-noir-background);
+  --markedit-gutter-active-color: var(--neon-noir-text);
+  --markedit-gutter-active-background-color: var(--neon-noir-active-line);
+  --markedit-fold-color: var(--neon-noir-comment);
+  --markedit-fold-placeholder-background-color: transparent;
+  --markedit-invisibles-color: var(--neon-noir-invisibles);
+  --markedit-invisibles-selected-color: var(--neon-noir-text);
+  --markedit-line-active-background-color: var(--neon-noir-active-line);
+  --markedit-line-active-box-shadow: none;
+  --markedit-completion-background: var(--neon-noir-background);
+  --markedit-completion-border-color: var(--neon-noir-invisibles);
+  --markedit-completion-selected-color: var(--neon-noir-text);
+  --markedit-completion-selected-background: var(--neon-noir-active-line);
+  --markedit-completion-match-color: var(--neon-noir-keyword);
+  --markedit-completion-match-text-shadow: none;
+  --markedit-preview-button-color: var(--neon-noir-comment);
+  --markedit-preview-button-hover-background-color: var(--neon-noir-active-line);
+
+  --markedit-markdown-heading-color: var(--neon-noir-keyword);
+  --markedit-markdown-heading-text-shadow: none;
+  --markedit-markdown-quote-color: var(--neon-noir-comment);
+  --markedit-markdown-quote-text-shadow: none;
+  --markedit-markdown-bold-color: var(--neon-noir-text);
+  --markedit-markdown-bold-text-shadow: none;
+  --markedit-markdown-italic-color: var(--neon-noir-text);
+  --markedit-markdown-italic-text-shadow: none;
+  --markedit-markdown-link-color: var(--neon-noir-link);
+  --markedit-markdown-link-text-shadow: none;
+  --markedit-markdown-link-destination-color: var(--neon-noir-link);
+  --markedit-markdown-inline-code-color: var(--neon-noir-string);
+  --markedit-markdown-inline-code-text-shadow: none;
+  --markedit-markdown-inline-code-background-color: var(--neon-noir-inline-code-background);
+  --markedit-markdown-divider-color: var(--neon-noir-invisibles);
+  --markedit-markdown-divider-text-shadow: none;
+  --markedit-markdown-code-info-color: var(--neon-noir-comment);
+  --markedit-markdown-code-info-text-shadow: none;
+  --markedit-markdown-marker-color: var(--neon-noir-comment);
+  --markedit-markdown-marker-text-shadow: none;
+  --markedit-markdown-task-marker-color: var(--neon-noir-keyword);
+  --markedit-markdown-code-block-background-color: transparent;
+  --markedit-markdown-frontmatter-background-color: transparent;
+  --markedit-markdown-table-background-color: transparent;
+
+  --markedit-syntax-name-color: var(--neon-noir-member);
+  --markedit-syntax-name-text-shadow: none;
+  --markedit-syntax-name-definition-color: var(--neon-noir-member-definition);
+  --markedit-syntax-literal-color: var(--neon-noir-number);
+  --markedit-syntax-literal-text-shadow: none;
+  --markedit-syntax-meta-color: var(--neon-noir-preprocessor);
+  --markedit-syntax-meta-text-shadow: none;
+  --markedit-syntax-meta-font-style: normal;
+  --markedit-syntax-processing-instruction-color: var(--neon-noir-preprocessor);
+  --markedit-syntax-comment-color: var(--neon-noir-comment);
+  --markedit-syntax-comment-text-shadow: none;
+  --markedit-syntax-keyword-color: var(--neon-noir-keyword);
+  --markedit-syntax-keyword-text-shadow: none;
+  --markedit-syntax-self-color: var(--neon-noir-keyword);
+  --markedit-syntax-null-color: var(--neon-noir-keyword);
+  --markedit-syntax-unit-color: var(--neon-noir-number);
+  --markedit-syntax-operator-color: var(--neon-noir-text);
+  --markedit-syntax-operator-text-shadow: none;
+  --markedit-syntax-keyword-operator-color: var(--neon-noir-keyword);
+  --markedit-syntax-punctuation-color: var(--neon-noir-text);
+  --markedit-syntax-punctuation-text-shadow: none;
+  --markedit-syntax-string-color: var(--neon-noir-string);
+  --markedit-syntax-string-text-shadow: none;
+  --markedit-syntax-string-special-color: var(--neon-noir-string);
+  --markedit-syntax-character-color: var(--neon-noir-number);
+  --markedit-syntax-regular-expression-color: var(--neon-noir-string);
+  --markedit-syntax-escape-color: var(--neon-noir-string);
+  --markedit-syntax-url-color: var(--neon-noir-link);
+  --markedit-syntax-atom-color: var(--neon-noir-keyword);
+  --markedit-syntax-boolean-color: var(--neon-noir-keyword);
+  --markedit-syntax-number-color: var(--neon-noir-number);
+  --markedit-syntax-variable-color: var(--neon-noir-member);
+  --markedit-syntax-variable-definition-color: var(--neon-noir-member-definition);
+  --markedit-syntax-property-color: var(--neon-noir-member);
+  --markedit-syntax-property-definition-color: var(--neon-noir-member-definition);
+  --markedit-syntax-type-color: var(--neon-noir-type);
+  --markedit-syntax-type-definition-color: var(--neon-noir-type-definition);
+  --markedit-syntax-class-color: var(--neon-noir-type);
+  --markedit-syntax-namespace-color: var(--neon-noir-type);
+  --markedit-syntax-attribute-color: var(--neon-noir-keyword);
+  --markedit-syntax-annotation-color: var(--neon-noir-keyword);
+  --markedit-syntax-tag-color: var(--neon-noir-type);
+  --markedit-syntax-label-color: var(--neon-noir-member);
+  --markedit-syntax-constant-color: var(--neon-noir-other-member);
+  --markedit-syntax-function-color: var(--neon-noir-member);
+  --markedit-syntax-function-property-color: var(--neon-noir-member);
+  --markedit-syntax-macro-color: var(--neon-noir-preprocessor);
+  --markedit-syntax-variable-special-color: var(--neon-noir-member);
+  --markedit-syntax-inserted-color: var(--neon-noir-inserted);
+  --markedit-syntax-inserted-background-color: transparent;
+  --markedit-syntax-inserted-text-shadow: none;
+  --markedit-syntax-deleted-color: var(--neon-noir-deleted);
+  --markedit-syntax-deleted-background-color: transparent;
+  --markedit-syntax-deleted-text-shadow: none;
+  --markedit-syntax-changed-color: var(--neon-noir-preprocessor);
+  --markedit-syntax-changed-text-shadow: none;
+  --markedit-syntax-invalid-color: var(--neon-noir-deleted);
+  --markedit-syntax-invalid-border-bottom: 1px dotted var(--neon-noir-deleted);
+  --markedit-syntax-invalid-text-shadow: none;
+}
