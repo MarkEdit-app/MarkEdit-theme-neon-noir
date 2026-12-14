@@ -80,7 +80,6 @@
   --markedit-gutter-color: var(--neon-noir-comment);
   --markedit-gutter-background-color: var(--neon-noir-background);
   --markedit-gutter-active-color: var(--neon-noir-text);
-  --markedit-gutter-active-background-color: var(--neon-noir-active-line);
   --markedit-fold-color: var(--neon-noir-comment);
   --markedit-fold-placeholder-background-color: transparent;
   --markedit-invisibles-color: var(--neon-noir-invisibles);
