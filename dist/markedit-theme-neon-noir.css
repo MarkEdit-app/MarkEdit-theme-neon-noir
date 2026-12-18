@@ -26,6 +26,7 @@
     --neon-noir-member: #00598b;
     --neon-noir-other-member: #5e00cc;
     --neon-noir-selection: #b3d7ff;
+    --neon-noir-selection-match: rgba(255, 176, 0, 0.3);
     --neon-noir-caret: #007aff;
     --neon-noir-active-line: #e6eaf4;
     --neon-noir-inline-code-background: rgba(207, 177, 182, 0.2);
@@ -51,6 +52,7 @@
     --neon-noir-member: #299ed9;
     --neon-noir-other-member: #9482e1;
     --neon-noir-selection: #3f638b;
+    --neon-noir-selection-match: rgba(255, 191, 71, 0.3);
     --neon-noir-caret: #007aff;
     --neon-noir-active-line: #253661;
     --neon-noir-inline-code-background: rgba(247, 94, 176, 0.2);
@@ -66,7 +68,7 @@
   --markedit-caret-color: var(--neon-noir-caret);
   --markedit-selection-background-color: var(--neon-noir-selection);
   --markedit-selection-match-color: var(--neon-noir-text);
-  --markedit-selection-match-background-color: var(--neon-noir-selection);
+  --markedit-selection-match-background-color: var(--neon-noir-selection-match);
   --markedit-search-match-color: var(--neon-noir-text);
   --markedit-search-match-background-color: var(--neon-noir-active-line);
   --markedit-search-match-outline: 1px solid var(--neon-noir-keyword);
